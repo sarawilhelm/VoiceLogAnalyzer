@@ -1,0 +1,7 @@
+caller,target,duration,status,quality,server,country
+0501111111,035551111,120,success,4.5,Server_A,Israel
+0502222222,035552222,45,failed,2.1,Server_B,USA
+0503333333,035553333,300,success,4.8,Server_A,Germany
+0504444444,035554444,80,failed,1.9,Server_C,Israel
+0505555555,035555555,200,success,4.2,Server_B,France
+0506666666,035556666,30,failed,2.5,Server_C,USA
